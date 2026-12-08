@@ -1,0 +1,11 @@
+name,state,control,sat_entry,earnings,predicted,residual
+Albany College of Pharmacy and Health Sciences,NY,Nonprofit,1172.0,131426.0,67953.0,63473.0
+Massachusetts College of Pharmacy and Health Sciences,MA,Nonprofit,1052.0,125557.0,63338.0,62219.0
+Massachusetts Institute of Technology,MA,Nonprofit,1479.0,143372.0,89860.0,53512.0
+Harvey Mudd College,CA,Nonprofit,1492.0,138687.0,90185.0,48502.0
+Franklin W Olin College of Engineering,MA,Nonprofit,1478.0,129455.0,82282.0,47173.0
+Bentley University,MA,Nonprofit,1214.0,120959.0,76779.0,44180.0
+Babson College,MA,Nonprofit,1269.0,123938.0,81499.0,42439.0
+Capitol Technology University,MD,Nonprofit,910.0,85035.0,45408.0,39627.0
+Stanford University,CA,Nonprofit,1444.0,124080.0,86694.0,37386.0
+California Institute of Technology,CA,Nonprofit,1521.0,128566.0,91889.0,36677.0

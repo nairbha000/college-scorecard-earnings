@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               earnings   R-squared:                       0.555
+Model:                            OLS   Adj. R-squared:                  0.553
+Method:                 Least Squares   F-statistic:                     179.4
+Date:                Mon, 07 Dec 2026   Prob (F-statistic):          2.96e-166
+Time:                        19:11:57   Log-Likelihood:                -13849.
+No. Observations:                1303   AIC:                         2.771e+04
+Df Residuals:                    1296   BIC:                         2.775e+04
+Df Model:                           6                                         
+Covariance Type:                  HC3                                         
+===========================================================================================
+                              coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------------
+Intercept               -1.124e+04   5856.254     -1.919      0.055   -2.27e+04     239.992
+C(control)[T.Nonprofit]  6628.4102   4392.826      1.509      0.131   -1981.370    1.52e+04
+C(control)[T.Public]     1.221e+04   4491.505      2.719      0.007    3408.767     2.1e+04
+sat_entry                  42.2204      5.144      8.207      0.000      32.138      52.303
+admit_rate              -1.084e+04   1783.892     -6.078      0.000   -1.43e+04   -7346.780
+net_price_k               504.4943     80.748      6.248      0.000     346.231     662.757
+grad_rate                2.487e+04   3273.596      7.596      0.000    1.85e+04    3.13e+04
+==============================================================================
+Omnibus:                      333.848   Durbin-Watson:                   1.714
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1466.314
+Skew:                           1.146   Prob(JB):                         0.00
+Kurtosis:                       7.664   Cond. No.                     2.71e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 2.71e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

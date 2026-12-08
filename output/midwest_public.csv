@@ -1,0 +1,35 @@
+name,state,sat_entry,earnings,predicted,residual
+Northeastern Illinois University,IL,890.0,52234.0,42561.0,9673.0
+University of Illinois Chicago,IL,1092.0,68740.0,59459.0,9281.0
+University of Minnesota-Crookston,MN,1006.0,58056.0,49671.0,8385.0
+University of Wisconsin-Platteville,WI,1050.0,61760.0,54459.0,7301.0
+University of Wisconsin-Parkside,WI,960.0,51129.0,45237.0,5892.0
+University of Wisconsin-Stout,WI,1000.0,58084.0,53978.0,4106.0
+Minnesota State University-Mankato,MN,1030.0,56922.0,53726.0,3196.0
+University of Illinois Urbana-Champaign,IL,1292.0,81054.0,77931.0,3123.0
+Chicago State University,IL,840.0,42778.0,39801.0,2977.0
+Saint Cloud State University,MN,1010.0,55813.0,52856.0,2957.0
+University of Wisconsin-Milwaukee,WI,1020.0,54990.0,52604.0,2386.0
+University of Minnesota-Duluth,MN,1100.0,62616.0,60293.0,2323.0
+University of Wisconsin-Oshkosh,WI,1030.0,55548.0,54937.0,611.0
+University of Wisconsin-River Falls,WI,1030.0,54458.0,54593.0,-135.0
+Bemidji State University,MN,1010.0,53755.0,53938.0,-183.0
+University of Wisconsin-Whitewater,WI,1040.0,55356.0,55737.0,-381.0
+University of Wisconsin-Superior,WI,1020.0,49606.0,50262.0,-656.0
+University of Wisconsin-Green Bay,WI,1040.0,52528.0,53585.0,-1057.0
+Southwest Minnesota State University,MN,1010.0,51342.0,52441.0,-1099.0
+Winona State University,MN,1070.0,58532.0,59763.0,-1231.0
+Northern Illinois University,IL,1010.0,57808.0,59113.0,-1305.0
+Southern Illinois University-Carbondale,IL,1000.0,53390.0,55295.0,-1905.0
+Southern Illinois University Edwardsville,IL,1050.0,56346.0,58344.0,-1998.0
+University of Wisconsin-Madison,WI,1268.0,73792.0,75934.0,-2142.0
+Minnesota State University Moorhead,MN,1020.0,50527.0,52997.0,-2470.0
+University of Minnesota-Twin Cities,MN,1230.0,69020.0,71742.0,-2722.0
+Western Illinois University,IL,980.0,54163.0,58717.0,-4554.0
+University of Wisconsin-Eau Claire,WI,1130.0,58561.0,63325.0,-4764.0
+University of Illinois Springfield,IL,1060.0,57103.0,62171.0,-5068.0
+Illinois State University,IL,1110.0,62117.0,67338.0,-5221.0
+University of Wisconsin-La Crosse,WI,1145.0,60378.0,65983.0,-5605.0
+Eastern Illinois University,IL,1000.0,51989.0,58306.0,-6317.0
+University of Wisconsin-Stevens Point,WI,1070.0,52021.0,58477.0,-6456.0
+University of Minnesota-Morris,MN,1158.0,50919.0,63986.0,-13067.0

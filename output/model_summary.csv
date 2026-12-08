@@ -1,0 +1,5 @@
+model,n,dollars_per_sat_point,ci_low,ci_high,r_squared
+Naive: today's SAT (2023-24),930,80.29,74.37,86.21,0.55
+Cohort-matched SAT,1322,80.9,74.89,86.9,0.47
+"Cohort-matched, same sample as controls",1303,81.32,75.3,87.33,0.48
+Cohort-matched + controls,1303,42.22,32.14,52.3,0.55
