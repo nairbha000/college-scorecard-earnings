@@ -1,5 +1,7 @@
 # Do Higher-SAT Colleges Produce Higher Earners? College Scorecard Regression
 
+[![tests](https://github.com/nairbha000/college-scorecard-earnings/actions/workflows/tests.yml/badge.svg)](https://github.com/nairbha000/college-scorecard-earnings/actions/workflows/tests.yml) ![Python](https://img.shields.io/badge/python-3.12-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 **Question:** Is a college's average SAT score linked to how much its students earn 10 years later, and how much of that link survives once cost, selectivity, graduation rate and school type are taken into account?
 
 **Data:** U.S. Department of Education College Scorecard, via the open [collegeScorecard](https://github.com/gadenbuie/scorecard-db) package (CC0). 1,322 bachelor's-degree colleges with both SAT and earnings data.
